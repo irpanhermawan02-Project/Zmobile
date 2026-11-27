@@ -1,6 +1,6 @@
-/* Zmobile Beta 0.23 - service worker: jalan offline, perbarui otomatis saat online */
-var CACHE = "zmobile-0.23";
-var FILES = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png", "./icons/icon-180.png", "./icons/favicon-64.png"];
+/* Zmobile Beta 0.33 - service worker: jalan offline, perbarui otomatis saat online */
+var CACHE = "zmobile-0.33";
+var FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./icon-180.png", "./favicon-64.png"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
 });
